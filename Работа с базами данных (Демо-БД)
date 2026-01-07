@@ -1,0 +1,11 @@
+SELECT 
+    pass.id,
+    pit.trip,
+    pit.passenger,
+    pit.place,
+    pass.name
+FROM
+    Passenger pass
+    INNER JOIN Pass_in_trip pit ON pass.id = pit.passenger
+WHERE
+    pit.trip = 7771;
